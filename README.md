@@ -115,10 +115,6 @@ Presented at CCSCNE 2026 · CogAI Lab, Caldwell University · [satym.me/research
 | Apr 2026 | **CCSCNE 2026**, Massachusetts | Presented my research |
 | Oct 2025 | **HackRU**, Rutgers University | Hackathon |
 
-## Toolbox
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,java,ts,js,python,php,androidstudio,react,nextjs,nodejs,flask,mongodb,postgres,mysql,firebase,supabase,git,linux&perline=9&theme=dark"><img src="https://skillicons.dev/icons?i=kotlin,java,ts,js,python,php,androidstudio,react,nextjs,nodejs,flask,mongodb,postgres,mysql,firebase,supabase,git,linux&perline=9&theme=light" alt="Kotlin, Java, TypeScript, JavaScript, Python, PHP, Android Studio, React, Next.js, Node.js, Flask, MongoDB, PostgreSQL, MySQL, Firebase, Supabase, Git, Linux"></picture>
-
 ## Get in touch
 
 The best way to reach me is by email at **[mail@satym.me](mailto:mail@satym.me)**. You can also find me here:
