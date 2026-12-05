@@ -1,133 +1,128 @@
-<div align="center">
-
-# नमस्ते, I'm Satyam Regmi 👋
-
-### Builder & Researcher · Computer Science @ Caldwell University · Research Assistant @ CogAI Lab
-
-<a href="https://satym.me">
-  <img src="https://readme-typing-svg.demolab.com/?lines=I+build+apps+people+open+every+day;I+study+how+minds+learn;Android+%C2%B7+Web+%C2%B7+AI&font=Fira+Code&center=true&width=520&height=40&vCenter=true&pause=1200&size=22&color=58A6FF" alt="I build apps people open every day, and I study how minds learn." />
-</a>
+<a href="https://satym.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Hello! I'm Satyam Regmi. I build apps people open every day, and I study how minds learn. Caldwell University, CogAI Lab, All Nepali News, Google Developer Group." width="100%"></picture></a>
 
 <p>
-  <a href="https://satym.me"><img src="https://img.shields.io/badge/Portfolio-satym.me-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://3d.satym.me"><img src="https://img.shields.io/badge/3D_Portfolio-3d.satym.me-7C3AED?style=flat-square&logo=threedotjs&logoColor=white" alt="3D portfolio" /></a>
-  <a href="https://www.linkedin.com/in/regmisatyam"><img src="https://img.shields.io/badge/LinkedIn-regmisatyam-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mail@satym.me"><img src="https://img.shields.io/badge/Email-mail%40satym.me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://satym.me/ResumeSatyamRegmi.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2EA44F?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+<a href="https://satym.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/portfolio-dark.svg"><img src="assets/buttons/portfolio-light.svg" alt="satym.me" height="40"></picture></a>
+<a href="https://satym.me/ResumeSatyamRegmi.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/resume-dark.svg"><img src="assets/buttons/resume-light.svg" alt="Résumé" height="40"></picture></a>
+<a href="https://www.linkedin.com/in/regmisatyam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><img src="assets/buttons/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
+<a href="mailto:mail@satym.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg"><img src="assets/buttons/email-light.svg" alt="Email" height="40"></picture></a>
 </p>
 
-</div>
+<br/>
 
----
+## About
 
-## About Me
+I'm a computer science student at **Caldwell University** and a research assistant at the **CogAI Lab**, advised by Dr. Vladislav Veksler, where I work on facial expression recognition and response, from LLM-assisted dialogue to infant studies.
 
-I'm a Computer Science student at **Caldwell University** (B.S., expected 2028) who builds products used by thousands of people every day and does research where cognitive science meets AI.
+Outside the lab, I build products end to end. In 2022 I founded **[All Nepali News](https://www.allnepalinews.com)**, an Android, iOS and web news app that now has more than 12,000 readers, and later its sister app, **[All India News](https://www.allindianews.app)**, in 13+ languages. I'm also Vice President of the **Google Developer Group** chapter at Caldwell, where I run events and host workshops.
 
-- 🧠 **Research Assistant, [CogAI Lab](https://satym.me/research)**: advised by Dr. Vladislav Veksler. I work on facial expression recognition and response, from LLM-assisted dialogue to infant studies.
-- 📰 **Founder, [All Nepali News](https://www.allnepalinews.com)** (2022–present): built the Android app and the admin portal behind its notifications. It has **12,000+ readers**, plus a sister app, [All India News](https://www.allindianews.app), in **13+ languages**.
-- 🤝 **Vice President, Google Developer Group**: Caldwell University chapter. I run events and host workshops, including one on building websites.
-- 🌐 **Full-stack & mobile:** apps, websites, APIs and developer tools, built end to end.
+<table>
+<tr>
+<td width="33%" valign="top">
+<details>
+<summary><b>For recruiters</b></summary>
+<br/>
 
----
+- B.S. Computer Science, Caldwell University, 2028
+- Research Assistant, CogAI Lab
+- Founder, All Nepali News
+- Vice President, GDG Caldwell
 
-## Featured Projects
+[Download résumé →](https://satym.me/ResumeSatyamRegmi.pdf)
 
-| Project | Description | Stack |
+</details>
+</td>
+<td width="33%" valign="top">
+<details>
+<summary><b>For developers</b></summary>
+<br/>
+
+- [`retex`](https://github.com/regmisatyam/retex): a markup language and compiler
+- [`llama-web-agent`](https://github.com/regmisatyam/llama-web-agent): voice or image to website
+- [`text-to-speech-ai-model`](https://github.com/regmisatyam/text-to-speech-ai-model)
+- [`dailyfeed-images`](https://github.com/regmisatyam/dailyfeed-images)
+
+[All repositories →](https://github.com/regmisatyam?tab=repositories)
+
+</details>
+</td>
+<td width="33%" valign="top">
+<details>
+<summary><b>For the curious</b></summary>
+<br/>
+
+- [Video-call my AI twin](https://satym.me)
+- [Explore my 3D website](https://3d.satym.me)
+- [Browse my site from a terminal](https://satym.me/terminal)
+- [Photography](https://satym.me/life)
+
+</details>
+</td>
+</tr>
+</table>
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%"><a href="https://www.allnepalinews.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/all-nepali-news-dark.svg"><img src="assets/projects/all-nepali-news-light.svg" alt="All Nepali News" width="100%"></picture></a></td>
+<td width="50%"><a href="https://www.allindianews.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/all-india-news-dark.svg"><img src="assets/projects/all-india-news-light.svg" alt="All India News" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/regmisatyam/retex"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/retex-dark.svg"><img src="assets/projects/retex-light.svg" alt="ReTeX" width="100%"></picture></a></td>
+<td width="50%"><a href="https://resume.satym.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/resumely-dark.svg"><img src="assets/projects/resumely-light.svg" alt="Resumely" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://foldrs.net"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/foldrs-dark.svg"><img src="assets/projects/foldrs-light.svg" alt="Foldrs.Net" width="100%"></picture></a></td>
+<td width="50%"><a href="https://guideofvisa.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/guide-of-visa-dark.svg"><img src="assets/projects/guide-of-visa-light.svg" alt="Guide of Visa" width="100%"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/regmisatyam/llama-web-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/llama-web-builder-dark.svg"><img src="assets/projects/llama-web-builder-light.svg" alt="LLAMA Web Builder" width="100%"></picture></a></td>
+<td width="50%"><a href="https://github.com/regmisatyam/text-to-speech-ai-model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/text-to-speech-dark.svg"><img src="assets/projects/text-to-speech-light.svg" alt="Text to Speech" width="100%"></picture></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+| Project | What it does | Stack |
 | --- | --- | --- |
-| 📰 **[All Nepali News](https://www.allnepalinews.com)** | Distraction-free news app for Nepali readers on Android, iOS and web. 12,000+ users. | Kotlin · React Native · Python · PHP |
-| 🇮🇳 **[All India News](https://www.allindianews.app)** | Ad-free native news app with news in 13+ languages. | Kotlin · Jetpack Compose · Python · React Native |
-| 📝 **[ReTeX](https://github.com/regmisatyam/retex)** | A markup language for résumés, CVs, academic bios and portfolios, with theming and four production-ready renderers. Published on [npm](https://www.npmjs.com/package/@regmisatyam/retex). | TypeScript · Compiler |
-| 📂 **[Foldrs.Net](https://foldrs.net)** | A collaborative space where startup teams share ideas, files and progress. | Next.js · Node.js · MongoDB |
-| 💼 **[Resumely](https://resume.satym.me)** | AI résumé builder and browser extension that detects a job page's applicant tracking system, autofills the application and tracks applications. | TypeScript · Browser Extension |
-| 🛂 **[Guide of Visa](https://guideofvisa.com)** | Visa guidance for different countries, with application tracking and an AI-powered mock visa interview. | Remix · Python · Supabase · Firebase |
-| 🦙 **[LLAMA Web Builder](https://github.com/regmisatyam/llama-web-agent)** | Describe a site out loud or show a screenshot, and an AI model builds the website. Presented at the Meta LLAMA event in NYC. | Next.js · LLAMA · Voice |
-| 🗣️ **[Text to Speech](https://github.com/regmisatyam/text-to-speech-ai-model)** | Turns text in any language into speech, available as a [Hugging Face Space](https://regmisatyam-text-to-speech.hf.space/) and an API. | Python · Hugging Face |
-| 🖼️ **[DailyFeed Images](https://github.com/regmisatyam/dailyfeed-images)** | Backend service that generates news-style composite images from real stock photographs, with no AI-generated imagery. | Python · Scraping · Unsplash |
+| [CopyPaste](https://copypaste.satym.me) | Copy text or an image on one device and paste it on another with a code | TypeScript |
+| [Sahitya Sanjaal](https://sahitya.allnepalinews.com) | A social network for writing and reading Nepali poems, gazals and stories | Next.js · Node.js · MongoDB |
+| [Teletech Nepal](https://teletechnepal.com) | Full-stack blogging platform with user and admin dashboards | Next.js · PostgreSQL · Prisma |
+| [GAgent Assistant](https://github.com/regmisatyam/llm-agent) | Personal assistant that works across Google services | Next.js · Firebase |
+| [SBP](https://github.com/regmisatyam/sbp) | Lightweight, self-hosted blogging platform | PHP · MySQL · Bootstrap |
+| [Fav Icon From Url](https://github.com/regmisatyam/FavIconFromUrl) | API that returns any site's favicon as JSON | Python |
+| [WordPress Custom API](https://github.com/regmisatyam/wp-custom-api) | Clean API for retrieving WordPress blog posts | PHP · WordPress |
+| [DailyFeed Images](https://github.com/regmisatyam/dailyfeed-images) | Generates news-style composite images from real stock photography | Python |
 
-<p align="center"><a href="https://satym.me/work"><b>See all work & tools →</b></a></p>
+[Everything on satym.me/work →](https://satym.me/work)
 
----
+</details>
 
 ## Research
 
-**Facial Expression Recognition and Response with Tension Mapping and LLM-Assisted Dialogue**, presented at *CCSCNE 2026* ([read more](https://satym.me/research))
+**Facial Expression Recognition and Response with Tension Mapping and LLM-Assisted Dialogue**<br/>
+Presented at CCSCNE 2026 · CogAI Lab, Caldwell University · [satym.me/research](https://satym.me/research)
 
----
+## Recent events
 
-## Recent Events
+| Date | Event | Highlight |
+| --- | --- | --- |
+| Oct 2026 | **Android Dev Summit 2026**, Mountain View, CA | Invited by Google |
+| Oct 2026 | **XReal Aura demo**, Mountain View, CA | Hands-on with Google's XR glasses |
+| May 2026 | **Meta LLAMA hackathon**, New York City | Presented the LLAMA Web Builder |
+| Apr 2026 | **CCSCNE 2026**, Massachusetts | Presented my research |
+| Oct 2025 | **HackRU**, Rutgers University | Hackathon |
 
-- 🤖 **Android Dev Summit 2026**, Mountain View, CA: invited by Google (Oct 2026)
-- 🥽 **XReal Aura Demo**, Mountain View, CA: hands-on with Google's XReal Aura XR glasses (Oct 2026)
-- 🦙 **Meta LLAMA Hackathon**, New York City: presented the LLAMA Web Builder (May 2026)
-- 🎓 **CCSCNE 2026**, Massachusetts: presented my research on facial expression recognition and response (Apr 2026)
-- 💻 **HackRU**, Rutgers University (Oct 2025)
+## Get in touch
 
----
-
-## Tech Stack
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,ts,js,python,php,cs,html,css&theme=dark" alt="Languages" />
-</p>
-
-**Mobile, Frameworks & Libraries**
+The best way to reach me is by email at **[mail@satym.me](mailto:mail@satym.me)**. You can also find me here:
 
 <p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,react,nextjs,remix,nodejs,express,flask,dotnet,wordpress,bootstrap&theme=dark" alt="Mobile, frameworks and libraries" />
+<a href="https://www.linkedin.com/in/regmisatyam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><img src="assets/buttons/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
+<a href="https://x.com/SatyamRegmiX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/x-dark.svg"><img src="assets/buttons/x-light.svg" alt="X" height="40"></picture></a>
+<a href="https://www.youtube.com/@satyamregmi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/youtube-dark.svg"><img src="assets/buttons/youtube-light.svg" alt="YouTube" height="40"></picture></a>
+<a href="https://3d.satym.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/3d-dark.svg"><img src="assets/buttons/3d-light.svg" alt="3D portfolio" height="40"></picture></a>
+<a href="https://satym.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/ai-dark.svg"><img src="assets/buttons/ai-light.svg" alt="Talk to my AI" height="40"></picture></a>
 </p>
-
-**Databases & Backend Services**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,prisma,supabase,firebase&theme=dark" alt="Databases and backend services" />
-</p>
-
-**Cloud & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vercel,heroku,git,github,vscode,linux,apple&theme=dark" alt="Cloud and tools" />
-</p>
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/regmisatyam?tab=repositories">
-  <img src="https://github-readme-stats.vercel.app/api?username=regmisatyam&show_icons=true&count_private=true&hide_border=true&theme=github_dark&bg_color=00000000" height="165" alt="GitHub stats" />
-</a>
-<a href="https://github.com/regmisatyam?tab=repositories">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=regmisatyam&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000" height="165" alt="Top languages" />
-</a>
-
-<a href="https://github.com/regmisatyam">
-  <img src="https://streak-stats.demolab.com?user=regmisatyam&hide_border=true&theme=github-dark-blue&background=00000000" alt="GitHub streak" />
-</a>
-
-<br/><br/>
-
-<img src="contributions.svg" alt="Contribution graph" width="100%" />
-
-</div>
-
----
-
-## Let's Build Something
-
-<div align="center">
-
-<a href="https://satym.me"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/regmisatyam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mail@satym.me"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://x.com/SatyamRegmiX"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://www.youtube.com/@satyamregmi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-
-<br/><br/>
-
-<sub>Want to chat? <a href="https://satym.me">Talk to my AI</a> on my website, or reach out at <a href="mailto:mail@satym.me">mail@satym.me</a>.</sub>
-
-</div>

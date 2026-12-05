@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="208" viewBox="0 0 440 208" role="img" aria-label="ReTeX. A markup language for résumés, CVs and portfolios, with four production renderers.">
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','Noto Sans Devanagari','Noto Sans JP',Helvetica,Arial,sans-serif; }
+  .k { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 11.5px; letter-spacing: 1.2px; fill: #818B98; }
+  .s { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 11.5px; letter-spacing: 1.2px; fill: #C8102E; }
+  .t { font-size: 22px; font-weight: 650; letter-spacing: -.3px; fill: #1F2328; }
+  .d { font-size: 15px; fill: #59636E; }
+  .x { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 12.5px; fill: #59636E; }
+</style>
+<rect x=".5" y=".5" width="439" height="207" rx="12" fill="#FFFFFF" stroke="#D1D9E0"/>
+<text x="24" y="38" class="k">LANGUAGE · NPM</text>
+<text x="416" y="38" class="s" text-anchor="end">OPEN SOURCE</text>
+<text x="24" y="72" class="t">ReTeX</text>
+<text x="24" y="104" class="d">A markup language for résumés, CVs and</text><text x="24" y="126" class="d">portfolios, with four production renderers.</text>
+<line x1="24" y1="157.5" x2="416" y2="157.5" stroke="#D1D9E0"/>
+<text x="24" y="185" class="x">TypeScript · Compiler</text>
+<path d="M404 185l8-8m-6 0h6v6" fill="none" stroke="#59636E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
