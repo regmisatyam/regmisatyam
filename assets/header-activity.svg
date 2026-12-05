@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="github activity">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#F0883E"/><stop offset="1" stop-color="#F0883E" stop-opacity="0"/></linearGradient></defs>
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+  .bar { transform-origin: 0 0; animation: grow 1.2s cubic-bezier(.2,.8,.2,1) forwards; transform: scaleX(0); }
+  @keyframes grow { to { transform: scaleX(1); } }
+  .c { animation: blink 1s step-end infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+<text x="0" y="34" font-size="15" fill="#F0883E" font-weight="700">05 /</text>
+<text x="52" y="34" font-size="26" fill="#8B949E" font-weight="700">~/<tspan fill="#F0883E">github activity</tspan><tspan class="c" fill="#F0883E">_</tspan></text>
+<rect class="bar" x="0" y="52" width="900" height="2" fill="url(#l)"/>
+</svg>
