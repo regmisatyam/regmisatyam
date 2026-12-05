@@ -1,77 +1,133 @@
+<div align="center">
 
-<p align="center">
-  <a href="https://satyamregmi.com.np/">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Learner;Web%20and%20Android%20Developer;UI/UX%20Designer&font=fira%20Code&center=true&width=440&height=35&vCenter=true&pause=1000&size=22" />
-  </a>
+# नमस्ते, I'm Satyam Regmi 👋
+
+### Builder & Researcher · Computer Science @ Caldwell University · Research Assistant @ CogAI Lab
+
+<a href="https://satym.me">
+  <img src="https://readme-typing-svg.demolab.com/?lines=I+build+apps+people+open+every+day;I+study+how+minds+learn;Android+%C2%B7+Web+%C2%B7+AI&font=Fira+Code&center=true&width=520&height=40&vCenter=true&pause=1200&size=22&color=58A6FF" alt="I build apps people open every day, and I study how minds learn." />
+</a>
+
+<p>
+  <a href="https://satym.me"><img src="https://img.shields.io/badge/Portfolio-satym.me-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://3d.satym.me"><img src="https://img.shields.io/badge/3D_Portfolio-3d.satym.me-7C3AED?style=flat-square&logo=threedotjs&logoColor=white" alt="3D portfolio" /></a>
+  <a href="https://www.linkedin.com/in/regmisatyam"><img src="https://img.shields.io/badge/LinkedIn-regmisatyam-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mail@satym.me"><img src="https://img.shields.io/badge/Email-mail%40satym.me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://satym.me/ResumeSatyamRegmi.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2EA44F?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
 </p>
 
+</div>
 
-  <a href="https://github.com/regmisatyam">
-    <img src="contributions.svg" />
-  </a>
+---
 
-<!--<p align="center">
- 🆅🅸🆂🅸🆃🅾🆁 🅲🅾🆄🅽🆃<br>
-  <img src="https://profile-counter.glitch.me/regmisatyam/count.svg"/>
-</p> -->
+## About Me
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=regmisatyam&theme=shadow_blue&layout=compact"width="48%"/> 
-</p>  
+I'm a Computer Science student at **Caldwell University** (B.S., expected 2028) who builds products used by thousands of people every day and does research where cognitive science meets AI.
 
-<p align="center">
-  <a href="https://github.com/regmisatyam?tab=repositories">
-    <img src="https://github-readme-stats-one-bice.vercel.app/api?username=regmisatyam&theme=transparent&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR" width="45%" alt="@regmisatyam's github-readme-stats">
-  </a>
-  <a href="https://github.com/regmisatyam?tab=stars">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=regmisatyam&theme=shadow-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="45%" alt="@AJ's github-readme-streak-stats">
-  </a>
-</p>
-<br/>
-<p align="center">
-  🅲🅾🅽🅽🅴🅲🆃 🆆🅸🆃🅷 🅼🅴
-   </p>
-<p align="center">
-    <a href="https://satyamregmi.com.np" target="_blank"><img alt="" src="https://img.shields.io/badge/Portfolio-000?logo=vercel&logoColor=yellow&style=for-the-badge" style="vertical-align:center" /></a>
-    <a href="https://fb.com/regmi.satyam" target="_blank"><img alt="" src="https://img.shields.io/badge/facebook-000?style=for-the-badge&logo=facebook&logoColor=3b5998" style="vertical-align:center" /></a>
-    <a href="https://x.com/SatyamRegmiX" target="_blank"><img alt="" src="https://img.shields.io/badge/x-000?style=for-the-badge&logo=twitter&logoColor=3b5998" style="vertical-align:center" /></a>
-    <a href="https://instagram.com/regmisatyam" target="_blank"><img alt="" src="https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=Instagram&logoColor=E4405F" style="vertical-align:center" /></a>
-    <a href="https://linkedin.com/in/regmisatyam/" target="_blank"><img alt="" src="https://img.shields.io/badge/LinkedIn-000?logo=linkedin&logoColor=0A66C2&style=for-the-badge" style="vertical-align:center" /></a>
-    <a href="https://www.youtube.com/@satyamregmi" target="_blank"><img alt="" src="https://img.shields.io/badge/Youtube%20-000?style=for-the-badge&logo=youtube&logoColor=white" style="vertical-align:center" /></a>
-    <a href="mailto:info@satyamregmi.com.np" target="_blank"><img alt="Email" src="https://img.shields.io/badge/Email%20-000?style=for-the-badge&logo=gmail&logoColor=white" style="vertical-align:center" /></a>
-</p>
+- 🧠 **Research Assistant, [CogAI Lab](https://satym.me/research)**: advised by Dr. Vladislav Veksler. I work on facial expression recognition and response, from LLM-assisted dialogue to infant studies.
+- 📰 **Founder, [All Nepali News](https://www.allnepalinews.com)** (2022–present): built the Android app and the admin portal behind its notifications. It has **12,000+ readers**, plus a sister app, [All India News](https://www.allindianews.app), in **13+ languages**.
+- 🤝 **Vice President, Google Developer Group**: Caldwell University chapter. I run events and host workshops, including one on building websites.
+- 🌐 **Full-stack & mobile:** apps, websites, APIs and developer tools, built end to end.
 
-<br />
+---
 
-<p align="center"> 
- 🆃🅴🅲🅷 🆂🆃🅰🅲🅺<br>
-  </p>
+## Featured Projects
 
-<p align="center">
-  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40" /></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" /></a>
-  <a href="https://nodejs.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40" /></a>
-  <a href="https://www.sqlite.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40" /></a>
-  <a href="https://dotnet.microsoft.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40" /></a>
-  <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40" /></a>
-</p>
+| Project | Description | Stack |
+| --- | --- | --- |
+| 📰 **[All Nepali News](https://www.allnepalinews.com)** | Distraction-free news app for Nepali readers on Android, iOS and web. 12,000+ users. | Kotlin · React Native · Python · PHP |
+| 🇮🇳 **[All India News](https://www.allindianews.app)** | Ad-free native news app with news in 13+ languages. | Kotlin · Jetpack Compose · Python · React Native |
+| 📝 **[ReTeX](https://github.com/regmisatyam/retex)** | A markup language for résumés, CVs, academic bios and portfolios, with theming and four production-ready renderers. Published on [npm](https://www.npmjs.com/package/@regmisatyam/retex). | TypeScript · Compiler |
+| 📂 **[Foldrs.Net](https://foldrs.net)** | A collaborative space where startup teams share ideas, files and progress. | Next.js · Node.js · MongoDB |
+| 💼 **[Resumely](https://resume.satym.me)** | AI résumé builder and browser extension that detects a job page's applicant tracking system, autofills the application and tracks applications. | TypeScript · Browser Extension |
+| 🛂 **[Guide of Visa](https://guideofvisa.com)** | Visa guidance for different countries, with application tracking and an AI-powered mock visa interview. | Remix · Python · Supabase · Firebase |
+| 🦙 **[LLAMA Web Builder](https://github.com/regmisatyam/llama-web-agent)** | Describe a site out loud or show a screenshot, and an AI model builds the website. Presented at the Meta LLAMA event in NYC. | Next.js · LLAMA · Voice |
+| 🗣️ **[Text to Speech](https://github.com/regmisatyam/text-to-speech-ai-model)** | Turns text in any language into speech, available as a [Hugging Face Space](https://regmisatyam-text-to-speech.hf.space/) and an API. | Python · Hugging Face |
+| 🖼️ **[DailyFeed Images](https://github.com/regmisatyam/dailyfeed-images)** | Backend service that generates news-style composite images from real stock photographs, with no AI-generated imagery. | Python · Scraping · Unsplash |
 
-<p align="center">
-  <a href="https://developer.android.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40" /></a>
+<p align="center"><a href="https://satym.me/work"><b>See all work & tools →</b></a></p>
 
-  <a href="https://getbootstrap.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40" /></a>
-  <a href="https://www.w3schools.com/cs/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40" /></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" /></a>
-  <a href="https://expressjs.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40" /></a>
-  <a href="https://heroku.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40" /></a>
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" /></a>
-  <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" /> </a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" alt="Microsoft SQL Server" width="40" height="40" /></a>
+---
 
-<a href="https://www.linux.org" target="_blank"><img src="https://seeklogo.com/images/K/kali-linux-logo-93027C57BD-seeklogo.com.png" alt="linux" width="40" height="40" /></a>  
-<a href="https://www.apple.com/macos/sonoma/" target="_blank"><img src="https://www.svgrepo.com/show/349442/macos.svg" alt="macos" width="40" height="40" /></a>
-  <a href="https://code.visualstudio.com" target="_blank"><img src="https://www.svgrepo.com/show/342347/visual-studio-code.svg" alt="vscode" width="40" height="40" /></a>
+## Research
+
+**Facial Expression Recognition and Response with Tension Mapping and LLM-Assisted Dialogue**, presented at *CCSCNE 2026* ([read more](https://satym.me/research))
+
+---
+
+## Recent Events
+
+- 🤖 **Android Dev Summit 2026**, Mountain View, CA: invited by Google (Oct 2026)
+- 🥽 **XReal Aura Demo**, Mountain View, CA: hands-on with Google's XReal Aura XR glasses (Oct 2026)
+- 🦙 **Meta LLAMA Hackathon**, New York City: presented the LLAMA Web Builder (May 2026)
+- 🎓 **CCSCNE 2026**, Massachusetts: presented my research on facial expression recognition and response (Apr 2026)
+- 💻 **HackRU**, Rutgers University (Oct 2025)
+
+---
+
+## Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,java,ts,js,python,php,cs,html,css&theme=dark" alt="Languages" />
 </p>
 
+**Mobile, Frameworks & Libraries**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,react,nextjs,remix,nodejs,express,flask,dotnet,wordpress,bootstrap&theme=dark" alt="Mobile, frameworks and libraries" />
+</p>
+
+**Databases & Backend Services**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,prisma,supabase,firebase&theme=dark" alt="Databases and backend services" />
+</p>
+
+**Cloud & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vercel,heroku,git,github,vscode,linux,apple&theme=dark" alt="Cloud and tools" />
+</p>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<a href="https://github.com/regmisatyam?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api?username=regmisatyam&show_icons=true&count_private=true&hide_border=true&theme=github_dark&bg_color=00000000" height="165" alt="GitHub stats" />
+</a>
+<a href="https://github.com/regmisatyam?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=regmisatyam&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000" height="165" alt="Top languages" />
+</a>
+
+<a href="https://github.com/regmisatyam">
+  <img src="https://streak-stats.demolab.com?user=regmisatyam&hide_border=true&theme=github-dark-blue&background=00000000" alt="GitHub streak" />
+</a>
+
+<br/><br/>
+
+<img src="contributions.svg" alt="Contribution graph" width="100%" />
+
+</div>
+
+---
+
+## Let's Build Something
+
+<div align="center">
+
+<a href="https://satym.me"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/regmisatyam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mail@satym.me"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://x.com/SatyamRegmiX"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.youtube.com/@satyamregmi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+
+<br/><br/>
+
+<sub>Want to chat? <a href="https://satym.me">Talk to my AI</a> on my website, or reach out at <a href="mailto:mail@satym.me">mail@satym.me</a>.</sub>
+
+</div>
