@@ -1,11 +1,15 @@
 <div align="center">
 
-# नमस्ते, I'm Satyam Regmi 👋
+<a href="https://satym.me">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Hello+%F0%9F%91%8B;%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87+%F0%9F%99%8F;Hola+%F0%9F%91%8B;Bonjour+%F0%9F%91%8B;Ciao+%F0%9F%91%8B;Konnichiwa+%F0%9F%99%87;Hallo+%F0%9F%91%8B&font=Fira+Code&weight=700&center=true&width=500&height=60&vCenter=true&pause=900&size=40&color=58A6FF" alt="Hello, Namaste, Hola, Bonjour, Ciao, Konnichiwa, Hallo" />
+</a>
+
+# I'm Satyam Regmi
 
 ### Builder & Researcher · Computer Science @ Caldwell University · Research Assistant @ CogAI Lab
 
 <a href="https://satym.me">
-  <img src="https://readme-typing-svg.demolab.com/?lines=I+build+apps+people+open+every+day;I+study+how+minds+learn;Android+%C2%B7+Web+%C2%B7+AI&font=Fira+Code&center=true&width=520&height=40&vCenter=true&pause=1200&size=22&color=58A6FF" alt="I build apps people open every day, and I study how minds learn." />
+  <img src="https://readme-typing-svg.demolab.com/?lines=I+build+apps+people+open+every+day;I+study+how+minds+learn;Android+%C2%B7+Web+%C2%B7+AI&font=Fira+Code&center=true&width=520&height=40&vCenter=true&pause=1200&size=22&color=8B949E" alt="I build apps people open every day, and I study how minds learn." />
 </a>
 
 <p>
