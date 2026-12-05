@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-label="Satyam Regmi. Builder and researcher.">
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','Noto Sans Devanagari','Noto Sans JP',Helvetica,Arial,sans-serif; }
+  .g { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 19px; fill: #FF7B88; opacity: 0; animation: g 19.2s infinite; }
+  @keyframes g { 0% { opacity: 0; } 1.50% { opacity: 1; } 11.00% { opacity: 1; } 12.50% { opacity: 0; } 100% { opacity: 0; } }
+  .name { font-size: 56px; font-weight: 700; letter-spacing: -2px; fill: #F0F6FC; }
+  .role { font-size: 19.5px; fill: #9198A1; }
+  .lab { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 11.5px; letter-spacing: 1.5px; fill: #656C76; }
+  .val { font-size: 16.5px; font-weight: 600; fill: #F0F6FC; }
+  .sub { font-size: 14px; fill: #9198A1; }
+</style>
+<text class="g" style="animation-delay:0.0s" x="0" y="30">Hello,</text><text class="g" style="animation-delay:2.4s" x="0" y="30">नमस्ते,</text><text class="g" style="animation-delay:4.8s" x="0" y="30">Hola,</text><text class="g" style="animation-delay:7.2s" x="0" y="30">Bonjour,</text><text class="g" style="animation-delay:9.6s" x="0" y="30">Ciao,</text><text class="g" style="animation-delay:12.0s" x="0" y="30">こんにちは,</text><text class="g" style="animation-delay:14.4s" x="0" y="30">Hallo,</text><text class="g" style="animation-delay:16.8s" x="0" y="30">Olá,</text>
+<text x="-2" y="96" class="name">I'm Satyam Regmi.</text>
+<text x="0" y="138" class="role">I build apps people open every day, and I study how minds learn.</text>
+<line x1="0" y1="176.5" x2="900" y2="176.5" stroke="#3D444D"/>
+<text x="0" y="216" class="lab">EDUCATION</text><text x="0" y="243" class="val">Caldwell University</text><text x="0" y="266" class="sub">B.S. Computer Science, 2028</text><text x="225" y="216" class="lab">RESEARCH</text><text x="225" y="243" class="val">CogAI Lab</text><text x="225" y="266" class="sub">Research Assistant</text><text x="450" y="216" class="lab">FOUNDER</text><text x="450" y="243" class="val">All Nepali News</text><text x="450" y="266" class="sub">12,000+ readers since 2022</text><text x="675" y="216" class="lab">COMMUNITY</text><text x="675" y="243" class="val">Google Developer Group</text><text x="675" y="266" class="sub">Vice President</text>
+</svg>

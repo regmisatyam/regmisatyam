@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="208" viewBox="0 0 440 208" role="img" aria-label="All Nepali News. A distraction-free news app for Nepali readers. Founded in 2022 and still running.">
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','Noto Sans Devanagari','Noto Sans JP',Helvetica,Arial,sans-serif; }
+  .k { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 11.5px; letter-spacing: 1.2px; fill: #656C76; }
+  .s { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 11.5px; letter-spacing: 1.2px; fill: #FF7B88; }
+  .t { font-size: 22px; font-weight: 650; letter-spacing: -.3px; fill: #F0F6FC; }
+  .d { font-size: 15px; fill: #9198A1; }
+  .x { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 12.5px; fill: #9198A1; }
+</style>
+<rect x=".5" y=".5" width="439" height="207" rx="12" fill="#0D1117" stroke="#3D444D"/>
+<text x="24" y="38" class="k">ANDROID · IOS · WEB</text>
+<text x="416" y="38" class="s" text-anchor="end">12,000+ READERS</text>
+<text x="24" y="72" class="t">All Nepali News</text>
+<text x="24" y="104" class="d">A distraction-free news app for Nepali</text><text x="24" y="126" class="d">readers. Founded in 2022 and still running.</text>
+<line x1="24" y1="157.5" x2="416" y2="157.5" stroke="#3D444D"/>
+<text x="24" y="185" class="x">Kotlin · React Native · Python · PHP</text>
+<path d="M404 185l8-8m-6 0h6v6" fill="none" stroke="#9198A1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="40" viewBox="0 0 158 40" role="img" aria-label="Talk to my AI">
+<rect x=".5" y=".5" width="157" height="39" rx="8" fill="#FFFFFF" stroke="#D1D9E0"/>
+<g transform="translate(16 12) scale(.6667)" fill="none" stroke="#1F2328" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.4A8.5 8.5 0 1 1 20.5 12z"/></g>
+<text x="41" y="25.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','Noto Sans Devanagari','Noto Sans JP',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#1F2328">Talk to my AI</text>
+</svg>
