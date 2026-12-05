@@ -119,13 +119,6 @@ Presented at CCSCNE 2026 · CogAI Lab, Caldwell University · [satym.me/research
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,java,ts,js,python,php,androidstudio,react,nextjs,nodejs,flask,mongodb,postgres,mysql,firebase,supabase,git,linux&perline=9&theme=dark"><img src="https://skillicons.dev/icons?i=kotlin,java,ts,js,python,php,androidstudio,react,nextjs,nodejs,flask,mongodb,postgres,mysql,firebase,supabase,git,linux&perline=9&theme=light" alt="Kotlin, Java, TypeScript, JavaScript, Python, PHP, Android Studio, React, Next.js, Node.js, Flask, MongoDB, PostgreSQL, MySQL, Firebase, Supabase, Git, Linux"></picture>
 
-## On GitHub
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=regmisatyam&show_icons=true&count_private=true&hide_border=true&hide_title=true&include_all_commits=true&theme=github_dark"><img src="https://github-readme-stats.vercel.app/api?username=regmisatyam&show_icons=true&count_private=true&hide_border=true&hide_title=true&include_all_commits=true&theme=default" alt="GitHub stats" height="150"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=regmisatyam&layout=compact&hide_border=true&langs_count=8&theme=github_dark"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=regmisatyam&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Most used languages" height="150"></picture>
-</p>
-
 ## Get in touch
 
 The best way to reach me is by email at **[mail@satym.me](mailto:mail@satym.me)**. You can also find me here:
